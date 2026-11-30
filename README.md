@@ -2,15 +2,17 @@
 
 Implementación en Java del método de Runge-Kutta de 4to orden (RK4) en forma vectorial para simular la respuesta libre de un circuito RLC serie (L = 1 H, R = 0.4 Ω, C = 1 F) mediante su sistema equivalente de ecuaciones diferenciales de primer orden.
 
-## Estructura del proyecto
+## Archivos del proyecto
 
-- `RK4CircuitoRLC.java`: Código fuente con la evaluación del sistema, suma vectorial escalada y el ciclo de integración RK4 para `nPuntos = 25`.
-- `README.md`: Instrucciones de clonación, compilación, ejecución y evidencia de salida.
-- `run-intellij.png`: Captura de pantalla de la consola (`Run`) en IntelliJ IDEA.
+- `RK4CircuitoRLC.java`: Código fuente de la simulación RK4 vectorial.
+- `run-intellij.png`: Captura de la ejecución en IntelliJ IDEA.
+- `README.md`: Documentación del proyecto.
 
-## Clonación, compilación y ejecución desde terminal
+## Ejecución
 
-1. Clonar el repositorio:
+1. Abre el proyecto en IntelliJ IDEA y ejecuta `RK4CircuitoRLC.java`.
+2. También puedes compilar y correr desde terminal en la carpeta del archivo:
 
 ```bash
-git clone [https://github.com/maurojosuesalazargarcia-crypto/MetodosNumericos-RK4-CircuitoRLC.git](https://github.com/maurojosuesalazargarcia-crypto/MetodosNumericos-RK4-CircuitoRLC.git)
+javac RK4CircuitoRLC.java
+java RK4CircuitoRLC
