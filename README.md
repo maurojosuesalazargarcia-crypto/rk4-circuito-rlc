@@ -1,17 +1,15 @@
-# RK4 Vectorial — Circuito RLC Serie
+# RK4 Circuito RLC
 
-Implementación en Java del método de Runge-Kutta de 4to orden (RK4) en forma vectorial para simular la respuesta libre de un circuito RLC serie (L = 1 H, R = 0.4 Ω, C = 1 F) mediante su sistema equivalente de ecuaciones diferenciales de primer orden.
+Código en Java del método RK4 vectorial para simular un circuito RLC serie con L = 1 H, R = 0.4 Ω y C = 1 F.
 
-## Archivos del proyecto
+## Archivos
 
-- `RK4CircuitoRLC.java`: Código fuente de la simulación RK4 vectorial.
-- `run-intellij.png`: Captura de la ejecución en IntelliJ IDEA.
-- `README.md`: Documentación del proyecto.
+- `RK4CircuitoRLC.java`: programa principal de la simulación.
+- `run-intellij.png`: captura de cuando lo corrí en IntelliJ IDEA.
 
-## Ejecución
+## Cómo correrlo
 
-1. Abre el proyecto en IntelliJ IDEA y ejecuta `RK4CircuitoRLC.java`.
-2. También puedes compilar y correr desde terminal en la carpeta del archivo:
+En IntelliJ IDEA solo abres `RK4CircuitoRLC.java` y le das Run. En terminal:
 
 ```bash
 javac RK4CircuitoRLC.java
