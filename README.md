@@ -13,8 +13,4 @@ Implementación en Java del método de Runge-Kutta de 4to orden (RK4) en forma v
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/maurojosuesalazargarcia-crypto/MetodosNumericos-RK4-CircuitoRLC.git
-
-## Impresión en pantalla (Run en IntelliJ IDEA)
-
-![Salida de ejecución en IntelliJ IDEA](run-intellij.png)
+git clone [https://github.com/maurojosuesalazargarcia-crypto/MetodosNumericos-RK4-CircuitoRLC.git](https://github.com/maurojosuesalazargarcia-crypto/MetodosNumericos-RK4-CircuitoRLC.git)
